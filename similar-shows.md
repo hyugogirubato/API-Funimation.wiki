@@ -14,7 +14,7 @@
 | Key| Value|
 |:--------------:|:-------------:|
 | slug| similar-shows-mobile |
-| pk| **SERIES_ID** |
+| pk| **SHOW_ID** |
 
 ## Response
 TODO: add response information
