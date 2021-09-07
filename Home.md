@@ -30,5 +30,9 @@ Welcome to the API-Funimation wiki!
 * [user](https://github.com/hyugogirubato/API-Funimation/wiki/user)
 * [watchhistory](https://github.com/hyugogirubato/API-Funimation/wiki/watchhistory)
 
-
+## Help
+* [modules (About us global)](https://github.com/hyugogirubato/API-Funimation/wiki/modules-(About-us-global))
+* [modules (Faq global)](https://github.com/hyugogirubato/API-Funimation/wiki/modules-(Faq-global))
+* [modules (Privacy global)](https://github.com/hyugogirubato/API-Funimation/wiki/modules-(Privacy-global))
+* [modules (Terms global)](https://github.com/hyugogirubato/API-Funimation/wiki/modules-(Terms-global))
 
