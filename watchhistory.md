@@ -13,7 +13,7 @@
 ## Params
 | Key| Value|
 |:--------------:|:-------------:|
-| video_id | **EPISODE_ID** |
+| video_id | **VIDEO_ID** |
 
 ## Response
 TODO: add response information
