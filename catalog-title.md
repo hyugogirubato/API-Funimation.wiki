@@ -1,7 +1,7 @@
 
 | Protocol | Method | URL|
 |:--------------:|:-------------:|:-------------:|
-| HTTP| GET| https://prod-api-funimationnow.dadcdigital.com/api/source/catalog/title/**SERIES_ID**/ |
+| HTTP| GET| https://prod-api-funimationnow.dadcdigital.com/api/source/catalog/title/SERIES_ID/ |
 
 ## Headers
 | Key| Value|
