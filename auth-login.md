@@ -12,8 +12,8 @@
 ## Data
 | Key| Value|
 |:--------------:|:-------------:|
-| email| EMAIL |
-| password| PASSWORD |
+| email| **EMAIL** |
+| password| **PASSWORD** |
 
 
 ## Response
