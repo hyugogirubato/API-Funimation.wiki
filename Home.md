@@ -2,6 +2,7 @@ Welcome to the API-Funimation wiki!
 
 ## Profile
 * [auth (Login)](https://github.com/hyugogirubato/API-Funimation/wiki/auth-(Login))
+* [auth (Register)](https://github.com/hyugogirubato/API-Funimation/wiki/auth-(Register))
 * [user](https://github.com/hyugogirubato/API-Funimation/wiki/user)
 
 ## Catalog
@@ -31,6 +32,7 @@ Welcome to the API-Funimation wiki!
 * [watchhistory](https://github.com/hyugogirubato/API-Funimation/wiki/watchhistory)
 
 ## Help
+* [source (Subscription products)](https://github.com/hyugogirubato/API-Funimation/wiki/source-(Subscription-products))
 * [modules (About us global)](https://github.com/hyugogirubato/API-Funimation/wiki/modules-(About-us-global))
 * [modules (Faq global)](https://github.com/hyugogirubato/API-Funimation/wiki/modules-(Faq-global))
 * [modules (Privacy global)](https://github.com/hyugogirubato/API-Funimation/wiki/modules-(Privacy-global))
