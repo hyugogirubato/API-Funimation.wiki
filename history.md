@@ -13,7 +13,6 @@
 ## Params
 | Key| Value|
 |:--------------:|:-------------:|
-| flat| true |
 | unique| true |
 | sort_direction| ASC |
 | sort| slug_exact |
